@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.turquoisestudio.zamansayaci",
+      "sha256_cert_fingerprints": [
+        "0D:29:20:44:0A:CE:77:DE:6E:36:3E:1B:B4:E9:66:47:67:68:A2:A3:EA:EA:D9:D0:37:C6:23:3B:DF:B5:84:5F",
+        "C8:3B:A5:52:4D:CE:58:CE:DC:AF:A4:B5:36:45:8C:E1:52:18:5E:0C:F2:F4:BC:0D:D1:71:34:1E:FC:29:0C:72"
+      ]
+    }
+  }
+]
